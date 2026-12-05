@@ -57,12 +57,7 @@ export function ownerFromServer(toolName: string): string | undefined {
 }
 
 function exactRank(toolName: string, query: string): number {
-  const name = toolName.toLowerCase()
-  if (name === query) return 0
-  const owner = ownerFromServer(toolName)
-  if (!owner) return 2
-  const bareTool = toolName.slice(owner.length + 2).toLowerCase()
-  return bareTool === query ? 1 : 2
+  return toolName.toLowerCase() === query ? 0 : 1
 }
 
 export function findOwnerMatches(

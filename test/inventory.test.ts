@@ -215,14 +215,14 @@ describe("MCPJungle owner lookup", () => {
           inOpencodeGroup: true,
         },
         {
-          name: "orphan__create_repository",
-          ownerServer: "orphan",
-          inOpencodeGroup: null,
-        },
-        {
           name: "github__nested__create_repository",
           ownerServer: "github",
           inOpencodeGroup: true,
+        },
+        {
+          name: "orphan__create_repository",
+          ownerServer: "orphan",
+          inOpencodeGroup: null,
         },
       ],
       total: 4,
