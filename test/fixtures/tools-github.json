@@ -1,0 +1,37 @@
+[
+  {
+    "ID": "tool-1",
+    "CreatedAt": "2026-01-01T00:00:00Z",
+    "UpdatedAt": "2026-01-02T00:00:00Z",
+    "DeletedAt": null,
+    "name": "github__create_repository",
+    "description": "Create a repository",
+    "enabled": true,
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "token": {
+          "type": "string",
+          "default": "STRUCTURED_SECRET_SENTINEL"
+        }
+      }
+    },
+    "annotations": {
+      "secret": "STRUCTURED_SECRET_SENTINEL"
+    }
+  },
+  {
+    "ID": "tool-2",
+    "CreatedAt": "2026-01-01T00:00:00Z",
+    "UpdatedAt": "2026-01-02T00:00:00Z",
+    "DeletedAt": null,
+    "name": "github__delete_repository",
+    "description": "Disabled <img src=x onerror=alert(1)> tool",
+    "enabled": false,
+    "input_schema": {
+      "STRUCTURED_SECRET_SENTINEL": true
+    },
+    "annotations": {
+      "authorization": "Bearer STRUCTURED_SECRET_SENTINEL"
+    }
+  }]

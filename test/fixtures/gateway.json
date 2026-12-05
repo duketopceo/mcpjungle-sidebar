@@ -1,0 +1,12 @@
+{
+  "health": {
+    "status": "ok",
+    "environment": {
+      "STRUCTURED_SECRET_SENTINEL": "never-expose-this-environment-value"
+    }
+  },
+  "metadata": {
+    "version": "v0.4.7-test",
+    "authorization": "Bearer STRUCTURED_SECRET_SENTINEL"
+  }
+}

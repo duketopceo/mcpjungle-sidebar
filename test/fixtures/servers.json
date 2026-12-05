@@ -1,0 +1,37 @@
+[
+  {
+    "name": "github",
+    "transport": "stdio",
+    "session_mode": "stateless",
+    "enabled": true,
+    "command": "docker",
+    "args": ["run", "STRUCTURED_SECRET_SENTINEL"],
+    "env": {
+      "GITHUB_PERSONAL_ACCESS_TOKEN": "STRUCTURED_SECRET_SENTINEL"
+    },
+    "url": "https://user:STRUCTURED_SECRET_SENTINEL@example.invalid/mcp",
+    "description": "Server description with STRUCTURED_SECRET_SENTINEL"
+  },
+  {
+    "name": "beta",
+    "transport": "streamable_http",
+    "session_mode": "stateful",
+    "enabled": false,
+    "command": "STRUCTURED_SECRET_SENTINEL",
+    "args": [],
+    "env": {},
+    "url": "https://STRUCTURED_SECRET_SENTINEL.example.invalid/mcp"
+  },
+  {
+    "name": "alpha",
+    "transport": "streamable_http",
+    "session_mode": "stateless",
+    "enabled": true,
+    "command": "",
+    "args": [],
+    "env": {
+      "API_KEY": "STRUCTURED_SECRET_SENTINEL"
+    },
+    "url": "http://127.0.0.1:9999/STRUCTURED_SECRET_SENTINEL"
+  }
+]

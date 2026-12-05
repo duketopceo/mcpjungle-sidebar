@@ -1,0 +1,54 @@
+[
+  {
+    "ID": "catalog-1",
+    "name": "github__create_repository",
+    "description": "STRUCTURED_SECRET_SENTINEL description must not cross owner lookup",
+    "enabled": true,
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "secret": { "const": "STRUCTURED_SECRET_SENTINEL" }
+      }
+    },
+    "annotations": {
+      "token": "STRUCTURED_SECRET_SENTINEL"
+    }
+  },
+  {
+    "ID": "catalog-2",
+    "name": "github__create_branch",
+    "description": "Create a branch",
+    "enabled": true,
+    "input_schema": { "STRUCTURED_SECRET_SENTINEL": true }
+  },
+  {
+    "ID": "catalog-3",
+    "name": "alpha__create_repository",
+    "description": "Create a repository in alpha",
+    "enabled": false
+  },
+  {
+    "ID": "catalog-4",
+    "name": "alpha__search_repositories",
+    "description": "Search repositories",
+    "enabled": true
+  },
+  {
+    "ID": "catalog-5",
+    "name": "orphan__create_repository",
+    "description": "Owner absent from server snapshot",
+    "enabled": true
+  },
+  {
+    "ID": "catalog-6",
+    "name": "malformed_tool_name",
+    "description": "No owner separator",
+    "enabled": true
+  },
+  {
+    "ID": "catalog-7",
+    "name": "github__nested__create_repository",
+    "description": "First separator wins",
+    "enabled": true
+  }
+]

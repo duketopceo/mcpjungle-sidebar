@@ -1,0 +1,8 @@
+{
+  "name": "opencode",
+  "description": "STRUCTURED_SECRET_SENTINEL group description",
+  "included_servers": ["github", "alpha"],
+  "sse_endpoint": "https://STRUCTURED_SECRET_SENTINEL.example.invalid/sse",
+  "sse_message_endpoint": "https://STRUCTURED_SECRET_SENTINEL.example.invalid/message",
+  "streamable_http_endpoint": "https://STRUCTURED_SECRET_SENTINEL.example.invalid/mcp"
+}
