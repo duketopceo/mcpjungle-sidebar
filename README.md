@@ -55,6 +55,29 @@ directory. Its `package.json` intentionally has no `exports` map. Runtime loads
 the root `index.js`, `rpc.js`, and `gui-experimental.cjs` entries directly. No
 config registration, root loader, or probe directory is used.
 
+## Install from GitHub
+
+Clone into the global OpenCode plugin directory and build:
+
+```sh
+git clone https://github.com/duketopceo/mcpjungle-sidebar.git \
+  ~/.config/opencode/plugins/mcpjungle-sidebar
+cd ~/.config/opencode/plugins/mcpjungle-sidebar
+bun install
+bun run build
+```
+
+Restart OpenCode after installation. Global discovery loads the root
+`index.js`, `rpc.js`, and `gui-experimental.cjs` entries. If the plugin lives
+somewhere else, add its local directory to the `plugins` array in
+`opencode.json` or `opencode.jsonc` instead:
+
+```jsonc
+{
+  "plugins": ["/absolute/path/to/mcpjungle-sidebar"],
+}
+```
+
 ## Build and verify
 
 From this directory:
